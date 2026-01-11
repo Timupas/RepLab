@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>RepLab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo" onclick="goHome()">RepLab</div>
+  <nav class="nav-links">
+    <a class="active" onclick="activateTab(this)">Home</a>
+    <a onclick="activateTab(this)">Catalog</a>
+    <a onclick="activateTab(this)">Best Batch</a>
+    <a onclick="activateTab(this)">Tools</a>
+    <a onclick="activateTab(this)">How To</a>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="hero-wrap">
+    <div class="glow"></div>
+    <h1 class="title">Search replicas</h1>
+  </div>
+  <input class="search" placeholder="Search by name or brand">
+
+  <div class="grid">
+    <div class="card" onclick="openProduct()">
+      <img src="https://i.imgur.com/1Q9Z1Zm.png">
+      <div class="card-info">
+        <span class="tag promoted">PROMOTED</span>
+        <h3>Balenciaga Track</h3>
+        <p class="price">¥212</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openProduct()">
+      <img src="https://i.imgur.com/2yaf2wb.png">
+      <div class="card-info">
+        <span class="tag new">NEW</span>
+        <h3>Jordan 4 Black Cat</h3>
+        <p class="price">¥189</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openProduct()">
+      <img src="https://i.imgur.com/Hu7FzG4.png">
+      <div class="card-info">
+        <h3>Nike Tech Fleece</h3>
+        <p class="price">¥95</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openProduct()">
+      <img src="https://i.imgur.com/0Xn7GQf.png">
+      <div class="card-info">
+        <span class="tag best">BEST</span>
+        <h3>Yeezy 350 V2</h3>
+        <p class="price">¥160</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="openProduct()">
+      <img src="https://i.imgur.com/Dh0yIQD.png">
+      <div class="card-info">
+        <h3>Supreme Hoodie</h3>
+        <p class="price">¥120</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- MOBILE NAV (original style) -->
+<nav class="mobile-nav">
+  <button class="active">🏠</button>
+  <button>🔍</button>
+  <button>🔥</button>
+  <button>👤</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>

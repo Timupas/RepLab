@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Balenciaga Track – RepLab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo" onclick="goHome()">RepLab</div>
+</header>
+
+<main class="product-page">
+  <!-- Left: carousel -->
+  <div class="product-gallery">
+    <img src="https://i.imgur.com/1Q9Z1Zm.png" class="product-img" id="mainImage">
+    <div class="thumbnails">
+      <img src="https://i.imgur.com/1Q9Z1Zm.png" onclick="changeImage(this)">
+      <img src="https://i.imgur.com/2yaf2wb.png" onclick="changeImage(this)">
+      <img src="https://i.imgur.com/Hu7FzG4.png" onclick="changeImage(this)">
+      <img src="https://i.imgur.com/0Xn7GQf.png" onclick="changeImage(this)">
+    </div>
+  </div>
+
+  <!-- Right: info -->
+  <div class="product-info">
+    <div class="source">WWTOP</div>
+    <h1>Balenciaga Track Black White</h1>
+    <p class="meta">¥212 · 2kg · 2–5d ship</p>
+
+    <div class="versions">
+      <button>Overseas Edition</button>
+      <button class="active">Good</button>
+      <button>P</button>
+      <button>Vg</button>
+      <button>Ok</button>
+    </div>
+
+    <div class="colors">
+      <img src="https://i.imgur.com/1Q9Z1Zm.png">
+      <img src="https://i.imgur.com/2yaf2wb.png">
+      <img src="https://i.imgur.com/Hu7FzG4.png">
+      <span class="more">+34</span>
+    </div>
+
+    <div class="sizes">
+      <button>35</button>
+      <button>36</button>
+      <button>37</button>
+      <button>38</button>
+      <button>39</button>
+    </div>
+
+    <div class="buy-wrapper">
+      <button class="buy-main" onclick="directBuy()">Buy</button>
+      <button class="buy-arrow" onclick="toggleAgents()">▼</button>
+    </div>
+
+    <div class="agents" id="agents">
+      <div class="agent best" onclick="buyVia('ACBuy')">ACBuy ⭐</div>
+      <div class="agent" onclick="buyVia('Kakobuy')">Kakobuy</div>
+      <div class="agent" onclick="buyVia('CNFans')">CNFans</div>
+    </div>
+
+    <div class="stats">
+      <span>👁 11K</span>
+      <span>❤️ 15</span>
+      <span>🛒 1.7K</span>
+    </div>
+  </div>
+</main>
+
+<nav class="mobile-nav">
+  <button>🏠</button>
+  <button class="active">🛒</button>
+  <button>🔥</button>
+  <button>👤</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
